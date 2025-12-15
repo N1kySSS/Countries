@@ -1,0 +1,24 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color purple_200
+color purple_500
+color purple_700
+color teal_200
+color teal_700
+color white
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+drawable im_flag_default
+mipmap ic_launcher
+mipmap ic_launcher_round
+string all_countries_error_text
+string app_name
+string clear_search_icon
+string leading_icon_description
+string search_hint
+string toast_text
+string trailing_icon_description
+style Theme.Countries
+xml backup_rules
+xml data_extraction_rules

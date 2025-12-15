@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Countries</string>
+    <string name="leading_icon_description">Назад</string>
+    <string name="trailing_icon_description">Поиск</string>
+    <string name="all_countries_error_text">Извините, произошла ошибка при загрузке данных.
+        Попробуйте позже или проверьте ваше интернет соединение</string>
+    <string name="toast_text">Скопировано в буфер обмена</string>
+    <string name="search_hint">Напишите название страны</string>
+    <string name="clear_search_icon">Очистить</string>
+</resources>
